@@ -24,7 +24,7 @@ Downloads and automatic update checks are public. No GitHub account is required.
 
 Open **Settings → Right-click presets** in Flipper. Enable up to three shortcuts, choose formats and presets, then click **Save shortcuts**.
 
-Right-click an audio file and choose a command such as **Flip to WAV**. On Windows 11, look under **Show more options**. Flipper saves the new file beside the original. If `Interview.wav` already exists, the next copy becomes `Interview (2).wav`.
+The list and the Explorer menu show the bitrate when it’s known. Right-click an audio file and choose a command such as **Flip to MP3 · 160 kbps · Podcast**. On Windows 11, look under **Show more options**. Flipper saves the new file beside the original. If `Interview.mp3` already exists, the next copy becomes `Interview (2).mp3`.
 
 ## From a quick edit to a broadcast batch
 
