@@ -20,6 +20,12 @@ Downloads and automatic update checks are public. No GitHub account is required.
 2. **Choose a format.** Pick MP3, WAV, FLAC or another output. Use **Presets** for common settings and **+ Output** for additional copies.
 3. **Choose a folder and click Convert all.** Flipper keeps your originals and checks the results by default. Choose **Open output folder** to find your files.
 
+## Convert from File Explorer
+
+Open **Settings → Right-click presets** in Flipper. Enable up to three shortcuts, choose formats and presets, then click **Save shortcuts**.
+
+Right-click an audio file and choose a command such as **Flip to WAV**. On Windows 11, look under **Show more options**. Flipper saves the new file beside the original. If `Interview.wav` already exists, the next copy becomes `Interview (2).wav`.
+
 ## From a quick edit to a broadcast batch
 
 - **Trim and preview.** Drag over a waveform to keep a section. Add fades, remove quiet edges or join several recordings.
