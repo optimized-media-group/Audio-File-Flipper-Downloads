@@ -7,7 +7,11 @@
 
 **Windows 10 and 11 · 64-bit (x64)**  ·  [Download the latest MSI](https://github.com/optimized-media-group/Audio-File-Flipper-Downloads/releases/latest/download/Audio-File-Flipper-x64.msi)  ·  [Release notes](https://github.com/optimized-media-group/Audio-File-Flipper-Downloads/releases/latest)
 
-Run **Audio-File-Flipper-x64.msi** and open **Audio File Flipper** from Start. On first launch, choose **Download tools** for a one-time download of about 76 MB. You can also select an existing Gyan FFmpeg 9.1 full build. The Windows preview is unsigned and requires .NET Framework 4.8.
+Run **Audio-File-Flipper-x64.msi** and open **Audio File Flipper** from Start. The installer is signed by **Optimized Media Group LLC** and requires .NET Framework 4.8.
+
+On Windows 11, setup asks whether to restart Windows Explorer. To refresh the right-click menu immediately, finish any file transfers, choose **Yes**, then reopen your folder after setup. Explorer closes open folders and tabs. Choose **No** to keep working. If the menu is missing, use Flipper’s queue shortcuts or sign out and back in later.
+
+On first launch, choose **Download tools** for a one-time download of about 76 MB. You can also select an existing Gyan FFmpeg 9.1 full build.
 
 Downloads and automatic update checks are public. No GitHub account is required.
 <!-- /download -->
@@ -24,7 +28,9 @@ Downloads and automatic update checks are public. No GitHub account is required.
 
 Open **Settings → Right-click presets** in Flipper. Enable up to three shortcuts, choose formats and presets, then click **Save shortcuts**.
 
-Choose **MP3** for any shortcut to select **128, 256 or 320 kbps** directly, keep the **192 kbps** default, or use a named preset. Right-click an audio file and choose a command such as **Flip to MP3 · 320 kbps**. On Windows 11, look under **Show more options**. Flipper saves the new file beside the original. If `Interview.mp3` already exists, the next copy becomes `Interview (2).mp3`.
+Choose **MP3** for any shortcut to select **128, 256 or 320 kbps** directly, keep the **192 kbps** default, or use a named preset. Right-click an audio file and choose a command such as **Flip to MP3 · 320 kbps**. On Windows 11, choose **Audio File Flipper** directly or under **App extensions**. The classic commands remain available under **Show more options**. Flipper saves the new file beside the original. If `Interview.mp3` already exists, the next copy becomes `Interview (2).mp3`.
+
+Some Windows 11 builds hide **Show more options** under **Windows Settings → Personalization → Context menu**. To keep your Windows settings unchanged, select files in Flipper’s queue and right-click → **Flip beside originals** to use your saved shortcuts.
 
 ## From a quick edit to a broadcast batch
 
